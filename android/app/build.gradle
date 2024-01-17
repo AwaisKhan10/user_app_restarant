@@ -81,3 +81,7 @@ dependencies {
     implementation "com.google.firebase:firebase-messaging:21.0.1"
 //    implementation 'com.facebook.android:facebook-android-sdk:latest.release'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
